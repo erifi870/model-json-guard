@@ -1,0 +1,7 @@
+[project]
+name = "model-json-guard"
+version = "0.1.0"
+authors = [{ name = "erifi870" }]
+requires-python = ">=3.10"
+[project.scripts]
+model-guard = "model_guard:main"
